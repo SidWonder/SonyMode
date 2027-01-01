@@ -19,7 +19,7 @@ codesign --force --sign - "$app"
 open "$app"
 ```
 
-Connect your earbuds in macOS Bluetooth settings and allow Bluetooth access if prompted. SonyMode has no Dock icon. To quit, click the mode and choose **Завершить SonyMode**.
+Connect your earbuds in macOS Bluetooth settings and allow Bluetooth access if prompted. SonyMode has no Dock icon. To quit, click the mode and choose **quit**.
 
 For automatic startup, move the built app to Applications and add it to Login Items in System Settings.
 
@@ -28,3 +28,7 @@ For automatic startup, move the built app to Applications and add it to Login It
 SonyMode uses AppKit and IOBluetooth to communicate locally over Sony's MDR v2 RFCOMM service. It listens for notifications and rechecks the mode every 15 seconds. It only opens a channel to already connected earbuds.
 
 Unofficial project, unaffiliated with Sony. Protocol reference and credit to [xm-connect](https://github.com/manurrdd/xm-connect/tree/ce37918b1edddf577e36faaa5c104a78592741b4), including its [WF-1000XM5 notes](https://github.com/manurrdd/xm-connect/blob/ce37918b1edddf577e36faaa5c104a78592741b4/docs/devices/WF-1000XM5.md). See [third-party notice](THIRD_PARTY_NOTICES.md).
+
+## License
+
+SonyMode is released under the [MIT License](LICENSE).

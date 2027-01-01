@@ -82,7 +82,7 @@ final class Monitor: NSObject, IOBluetoothRFCOMMChannelDelegate {
                 choice.target = self
             }
             menu.addItem(.separator())
-            menu.addItem(withTitle:"Завершить SonyMode", action:#selector(NSApplication.terminate(_:)), keyEquivalent:"q")
+            menu.addItem(withTitle:"quit", action:#selector(NSApplication.terminate(_:)), keyEquivalent:"q")
             item?.menu = menu
         }
         item?.button?.title = label
